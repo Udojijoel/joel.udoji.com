@@ -26,7 +26,7 @@ export async function POST(req: NextRequest) {
     const { data, error } = await resend.emails.send({
       from: "Portfolio Contact <onboarding@resend.dev>", // Replace with your verified domain later
       to: [process.env.CONTACT_EMAIL ?? "udojijoel52@gmail.com"],
-      replyTo: email,
+      reply_to: email,
       subject: `New message from ${name} — Portfolio`,
       html: `
         <div style="font-family: system-ui, sans-serif; max-width: 560px; margin: 0 auto; color: #1c1917;">
